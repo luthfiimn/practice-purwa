@@ -1,1 +1,1 @@
-latihan untuk commit & push lewat terminal
+latihan untuk commit & push lewat commit
