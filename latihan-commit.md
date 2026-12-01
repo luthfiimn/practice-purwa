@@ -1,0 +1,1 @@
+latihan untuk commit & push lewat terminal
